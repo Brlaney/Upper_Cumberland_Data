@@ -1,0 +1,16 @@
+# Environments & secrets
+.venv/
+.env
+.env.local
+
+# Generated artifacts
+data-output/
+logs/
+
+# Cached downloads (TIGER shapefiles, TDOT GeoJSON) — repopulated on first run
+data/cache/
+
+# Python
+__pycache__/
+*.pyc
+*.sqlite3

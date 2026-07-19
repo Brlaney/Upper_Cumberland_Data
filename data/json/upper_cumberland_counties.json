@@ -1,0 +1,89 @@
+{
+  "region_slug": "upper_cumberland",
+  "counties": [
+    {
+      "county_name": "Putnam County, Tennessee",
+      "slug": "putnam",
+      "state_fips": "47",
+      "county_fips": "141"
+    },
+    {
+      "county_name": "White County, Tennessee",
+      "slug": "white",
+      "state_fips": "47",
+      "county_fips": "185"
+    },
+    {
+      "county_name": "Overton County, Tennessee",
+      "slug": "overton",
+      "state_fips": "47",
+      "county_fips": "133"
+    },
+    {
+      "county_name": "Fentress County, Tennessee",
+      "slug": "fentress",
+      "state_fips": "47",
+      "county_fips": "049"
+    },
+    {
+      "county_name": "Pickett County, Tennessee",
+      "slug": "pickett",
+      "state_fips": "47",
+      "county_fips": "137"
+    },
+    {
+      "county_name": "Clay County, Tennessee",
+      "slug": "clay",
+      "state_fips": "47",
+      "county_fips": "027"
+    },
+    {
+      "county_name": "Jackson County, Tennessee",
+      "slug": "jackson",
+      "state_fips": "47",
+      "county_fips": "087"
+    },
+    {
+      "county_name": "Smith County, Tennessee",
+      "slug": "smith",
+      "state_fips": "47",
+      "county_fips": "159"
+    },
+    {
+      "county_name": "DeKalb County, Tennessee",
+      "slug": "dekalb",
+      "state_fips": "47",
+      "county_fips": "041"
+    },
+    {
+      "county_name": "Cannon County, Tennessee",
+      "slug": "cannon",
+      "state_fips": "47",
+      "county_fips": "015"
+    },
+    {
+      "county_name": "Warren County, Tennessee",
+      "slug": "warren",
+      "state_fips": "47",
+      "county_fips": "177"
+    },
+    {
+      "county_name": "Van Buren County, Tennessee",
+      "slug": "van_buren",
+      "state_fips": "47",
+      "county_fips": "175"
+    },
+    {
+      "county_name": "Cumberland County, Tennessee",
+      "slug": "cumberland",
+      "state_fips": "47",
+      "county_fips": "035"
+    },
+    {
+      "county_name": "Macon County, Tennessee",
+      "slug": "macon",
+      "state_fips": "47",
+      "county_fips": "111"
+    }
+  ]
+}

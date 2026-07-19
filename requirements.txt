@@ -1,0 +1,22 @@
+# Data processing
+pandas
+numpy
+scipy
+seaborn
+
+# Geospatial
+geopandas
+shapely
+pyproj
+rtree
+
+# Plotting
+matplotlib
+pillow
+
+# Census / HTTP
+requests
+certifi
+python-dotenv
+census
+us
