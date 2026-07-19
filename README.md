@@ -33,6 +33,8 @@ the commands below.
   geopandas import).
 - **`data/json/upper_cumberland_counties.json`** — the 14-county region
   manifest (names, slugs, FIPS codes).
+- **`docs/DATA_DICTIONARY.md`** — schemas for every generated dataset:
+  columns, units, join keys, and methodology notes.
 
 ## Quickstart
 

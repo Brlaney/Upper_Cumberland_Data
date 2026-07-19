@@ -22,6 +22,7 @@ apps/analytics/census/   # Census API pipeline, charts, stats, regional analysis
 apps/analytics/geo.py    # Shared helpers: download_cached, require_geopandas
 scripts/                 # Standalone map generators (transportation suite)
 data/json/               # Tracked reference inputs (region manifest)
+docs/                    # DATA_DICTIONARY.md — schemas for every generated dataset
 data/cache/              # Downloaded TIGER/TDOT data (gitignored)
 data-output/             # Generated artifacts (gitignored)
 assets/                  # Tracked sample renders for the README
@@ -48,6 +49,14 @@ python -m apps.analytics.census.batch --output-dir data-output/analytics/census
 
 - State FIPS `47` (Tennessee); region counties listed in
   `data/json/upper_cumberland_counties.json` (Putnam is `141`).
+
+## Working with the data
+
+Read `docs/DATA_DICTIONARY.md` before interpreting any generated CSV/JSON —
+it documents every table's columns, units, join keys (`county_geoid`,
+`tract_geoid`, slugs), and the stress-index methodology. The full ACS
+extracts under `data-output/analytics/census/full/` are long-format and
+self-describing (`variable_code` + `variable_label` per row).
 
 ## Data-quality notes
 
